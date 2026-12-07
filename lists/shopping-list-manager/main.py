@@ -1,35 +1,45 @@
-shoppinglist = ["Banana", "Orange", "Apple", "Mango", "Lemon"];
-print(shoppinglist);
-print(shoppinglist[0]);
-print(shoppinglist[-1])
+
+# Create an empty shopping list
+shoppinglist = []
+
+# Ask the user to enter the first item and add it to the list
+item = input("Enter first item: ").capitalize()
+shoppinglist.append(item)
+
+# Ask the user to enter the second item and add it to the list
+item = input("Enter second item: ").capitalize()
+shoppinglist.append(item)
+
+# Ask the user to enter the third item and add it to the list
+item = input("Enter third item: ").capitalize()
+shoppinglist.append(item)
+
+# Ask the user to enter the fourth item and add it to the list
+item = input("Enter fourth item: ").capitalize()
+shoppinglist.append(item)
+
+# Ask the user to enter the fifth item and add it to the list
+item = input("Enter fifth item: ").capitalize()
+shoppinglist.append(item)
+
+# Display all items in the shopping list
+print(shoppinglist)
+
+# Display the total number of items in the shopping list
 print(len(shoppinglist))
 
-shoppinglist.append("Avocado");
-shoppinglist.insert(2, "Pineapple");
-shoppinglist.extend(["Watermelon", "Grapes"]);
-print(shoppinglist);
-
-shoppinglist.remove("Mango");
-shoppinglist.pop(0)
-print(shoppinglist);
-
-shoppinglist = ["Banana", "Orange", "Apple", "Mango", "Lemon"];
-shoppinglist[2] = "Pineapple";
-shoppinglist[4] = "Watermelon";
+# Update the second item in the list to Apple
+shoppinglist[1] = "Apple"
 print(shoppinglist)
 
-shoppinglist = ["Banana", "Orange", "Apple", "Mango", "Lemon"];
-del shoppinglist[1];
-print(shoppinglist);
-
-shoppinglist = ["Banana", "Orange", "Apple", "Mango", "Lemon"];
-shoppinglist.clear();
+# Remove the last item from the shopping list
+shoppinglist.pop()
 print(shoppinglist)
 
-shoppinglist = ["Banana", "Orange", "Apple", "Mango", "Lemon"];
+# Arrange the shopping list items in alphabetical order
 shoppinglist.sort()
-print(shoppinglist);
+print(shoppinglist)
 
-shoppinglist = ["Banana", "Orange", "Apple", "Mango", "Lemon"];
-shoppinglist.sort(reverse=True);
-print(shoppinglist);
+# Reverse the current order of the shopping list
+shoppinglist.reverse()
+print(shoppinglist)
